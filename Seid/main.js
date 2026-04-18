@@ -15,7 +15,7 @@
 // }
 
 
-let ad = 'Elnur'
+// let ad = 'Elnur'
 let soyad = "qasimov"
 
 
