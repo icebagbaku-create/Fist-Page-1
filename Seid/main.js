@@ -15,11 +15,12 @@
 // }
 
 
-// let ad = 'Elnur'
-// let soyad = "qasimov"
+let ad = 'Elnur'
+let soyad = "qasimov"
 
 
-// console.log(ad + soyad);
+console.log(ad + soyad);
+
 
 
 
